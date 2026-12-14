@@ -168,11 +168,21 @@ There are no built-in accounts; create one per role using menu option `1`.
 
 Measured with `python evaluation.py --users 200 --k 10`:
 
-| Date | Strategy | K | Users | Precision@K | Recall@K | Hit Rate | Avg ms | p95 ms |
-| 2026-12-14 | Based on your genres (`AttributeRecommender`) | 10 | 200 | 0.010 | 0.011 | 0.090 | 9.8 | 18.8 |
-| 2026-12-14 | AI picks: similar plots (`SemanticAIRecommender`) | 10 | 200 | 0.000 | 0.000 | 0.000 | 13.0 | 15.5 |
-| 2026-12-14 | Trending (`TrendingFallbackRecommender`) | 10 | 200 | 0.062 | 0.066 | 0.395 | 1.0 | 1.2 |
-| 2026-12-14 | Home feed (all strategies) | 10 | 200 | 0.008 | 0.008 | 0.070 | 17.1 | 19.2 |
+| Date       | Strategy                                          | K  | Users | Precision@K 
+| 2026-12-14 | Based on your genres (`AttributeRecommender`)     | 10 | 200   | 0.010       
+| 2026-12-14 | AI picks: similar plots (`SemanticAIRecommender`) | 10 | 200   | 0.000       
+| 2026-12-14 | Trending (`TrendingFallbackRecommender`)          | 10 | 200   | 0.062       
+| 2026-12-14 | Home feed (all strategies)                        | 10 | 200   | 0.008       
+
+
+| Date       | Strategy                                          | Recall@K | Hit Rate | Avg ms | p95 ms |
+| 2026-12-14 | Based on your genres (`AttributeRecommender`)     | 0.011    | 0.090    | 9.8    | 18.8   |           
+| 2026-12-14 | AI picks: similar plots (`SemanticAIRecommender`) | 0.000    | 0.000    | 13.0   | 15.5   |          
+| 2026-12-14 | Trending (`TrendingFallbackRecommender`)          | 0.066    | 0.395    | 1.0    | 1.2    |            
+| 2026-12-14 | Home feed (all strategies)                        | 0.008    | 0.070    | 17.1   | 19.2   |          
+
+
+
 
 **Summary of results:**
 * **Performance (< 500 ms requirement)**: Met. Individual strategies run in 1.2 - 18.8 ms (p95), and the combined parallel home feed loads in **17.1 ms on average (19.2 ms p95)**, well under the 500 ms target. With `--simulate-ai-delay`, the 450 ms timeout triggers the trending fallback and keeps total load time under 500 ms.
