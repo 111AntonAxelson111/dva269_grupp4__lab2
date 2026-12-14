@@ -167,7 +167,7 @@ There are no built-in accounts; create one per role using menu option `1`.
 ## Benchmark Results
 
 Measured with `python evaluation.py --users 200 --k 10`:
-´´´
+```
 | Date       | Strategy                                          | K  | Users | Precision@K 
 | 2026-12-14 | Based on your genres (`AttributeRecommender`)     | 10 | 200   | 0.010       
 | 2026-12-14 | AI picks: similar plots (`SemanticAIRecommender`) | 10 | 200   | 0.000       
@@ -180,7 +180,7 @@ Measured with `python evaluation.py --users 200 --k 10`:
 | 2026-12-14 | AI picks: similar plots (`SemanticAIRecommender`) | 0.000    | 0.000    | 13.0   | 15.5   |          
 | 2026-12-14 | Trending (`TrendingFallbackRecommender`)          | 0.066    | 0.395    | 1.0    | 1.2    |            
 | 2026-12-14 | Home feed (all strategies)                        | 0.008    | 0.070    | 17.1   | 19.2   |          
-´´´
+```
 
 
 
