@@ -1,0 +1,119 @@
+hämtade den ifrån https://www.kaggle.com/datasets/grouplens/movielens-20m-dataset
+
+
+
+
+
+
+
+
+
+
+genomescores.csv
+"movieId","tagId","relevance"
+1,1,0.025
+1,2,0.025
+1,3,0.05775
+1,4,0.09675
+1,5,0.14675
+1,6,0.217
+1,7,0.067
+1,8,0.26275
+1,9,0.262
+1,10,0.032
+1,11,0.577
+1,12,0.11625
+1,13,0.188
+...
+
+
+
+
+genome tags.csv:
+"tagId","tag"
+1,"007"
+2,"007 (series)"
+3,"18th century"
+4,"1920s"
+5,"1930s"
+6,"1950s"
+7,"1960s"
+8,"1970s"
+9,"1980s"
+10,"19th century"
+11,"3d"
+12,"70mm"
+13,"80s"
+...
+
+link.csv:
+"movieId","imdbId","tmdbId"
+1,114709,862
+2,113497,8844
+3,113228,15602
+4,114885,31357
+5,113041,11862
+6,113277,949
+7,114319,11860
+8,112302,45325
+9,114576,9091
+10,113189,710
+11,112346,9087
+12,112896,12110
+13,112453,21032
+...
+
+
+movie.csv:
+"movieId","title","genres"
+1,"Toy Story (1995)","Adventure|Animation|Children|Comedy|Fantasy"
+2,"Jumanji (1995)","Adventure|Children|Fantasy"
+3,"Grumpier Old Men (1995)","Comedy|Romance"
+4,"Waiting to Exhale (1995)","Comedy|Drama|Romance"
+5,"Father of the Bride Part II (1995)","Comedy"
+6,"Heat (1995)","Action|Crime|Thriller"
+7,"Sabrina (1995)","Comedy|Romance"
+8,"Tom and Huck (1995)","Adventure|Children"
+9,"Sudden Death (1995)","Action"
+10,"GoldenEye (1995)","Action|Adventure|Thriller"
+11,"American President, The (1995)","Comedy|Drama|Romance"
+12,"Dracula: Dead and Loving It (1995)","Comedy|Horror"
+13,"Balto (1995)","Adventure|Animation|Children"
+14,"Nixon (1995)","Drama"
+15,"Cutthroat Island (1995)","Action|Adventure|Romance"
+16,"Casino (1995)","Crime|Drama"
+17,"Sense and Sensibility (1995)","Drama|Romance"
+18,"Four Rooms (1995)","Comedy"
+19,"Ace Ventura: When Nature Calls (1995)","Comedy"
+
+
+
+rating.csv
+"userId","movieId","rating","timestamp"
+1,2,3.5,2005-04-02 23:53:47
+1,29,3.5,2005-04-02 23:31:16
+1,32,3.5,2005-04-02 23:33:39
+1,47,3.5,2005-04-02 23:32:07
+1,50,3.5,2005-04-02 23:29:40
+1,112,3.5,2004-09-10 03:09:00
+1,151,4,2004-09-10 03:08:54
+1,223,4,2005-04-02 23:46:13
+1,253,4,2005-04-02 23:35:40
+1,260,4,2005-04-02 23:33:46
+
+
+
+
+"userId","movieId","tag","timestamp"
+18,4141,"Mark Waters",2009-04-24 18:19:40
+65,208,"dark hero",2013-05-10 01:41:18
+65,353,"dark hero",2013-05-10 01:41:19
+65,521,"noir thriller",2013-05-10 01:39:43
+65,592,"dark hero",2013-05-10 01:41:18
+65,668,"bollywood",2013-05-10 01:37:56
+65,898,"screwball comedy",2013-05-10 01:42:40
+65,1248,"noir thriller",2013-05-10 01:39:43
+65,1391,"mars",2013-05-10 01:40:55
+65,1617,"neo-noir",2013-05-10 01:43:37
+65,1694,"jesus",2013-05-10 01:38:45
+65,1783,"noir thriller",2013-05-10 01:39:43
